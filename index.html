@@ -6,20 +6,34 @@
     <!-- ไม่มีไอคอนของเว็บ กำหนดค่าว่างไว้เพื่อไม่ให้ Browser ขอ favicon.ico -->
     <link rel="icon" href="data:," />
     <title>ระบบยืม-คืนอุปกรณ์</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
-    <main>
-      <h1>ระบบยืม-คืนอุปกรณ์</h1>
+    <div class="container">
+      <main>
+        <header class="app-header">
+          <div class="logo-badge">📦</div>
+          <h1>ระบบยืม-คืนอุปกรณ์</h1>
+          <!-- CP4: เปลี่ยน ... เป็นชื่อของตัวเอง (ไม่ต้องใส่รหัสนักศึกษา) -->
+          <p id="developer">ผู้พัฒนา: Kanokwan</p>
+        </header>
 
-      <!-- CP4: เปลี่ยน ... เป็นชื่อของตัวเอง (ไม่ต้องใส่รหัสนักศึกษา) -->
-      <p id="developer">ผู้พัฒนา: Kanokwan</p>
+        <section class="content-section">
+          <div class="summary-wrapper">
+            <p id="summary">กำลังโหลดข้อมูล</p>
+          </div>
 
-      <p id="summary">กำลังโหลดข้อมูล</p>
-
-      <!-- CP5: รายการอุปกรณ์จะแสดงในกล่องนี้ -->
-      <ul id="equipment-list"></ul>
-    </main>
+          <!-- CP5: รายการอุปกรณ์จะแสดงในกล่องนี้ -->
+          <ul id="equipment-list"></ul>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/main.js"></script>
   </body>
 </html>
